@@ -15,6 +15,14 @@ This repository contains the shareable demo version of a private personal financ
 - Synthetic demo payload only
 - Static Vercel deployment
 
+## KPI definitions
+
+- **Saved + Invested Rate:** `(retained cash + investments) / inflows`
+- **Retained Cash:** `inflows - outflows`, shown as a dollar amount
+- **Spend Share:** `total spend / inflows`
+
+The dashboard uses **Saved + Invested Rate** as the primary percentage metric because investments are treated as savings in this demo.
+
 ## Data privacy
 
 No real bank, brokerage, credit card, statement, or transaction data should be committed to this repository. The dashboard reads only the synthetic `public/finance-payload.json` file plus client-side demo overrides.
@@ -32,6 +40,7 @@ vercel-finance-dashboard/
     cashflow-shape.js
     allocation-polish.js
     review-lines.js
+    saved-invested-rate.js
   scripts/
     build.mjs
     demo-payload.mjs
