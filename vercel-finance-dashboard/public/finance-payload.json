@@ -1,0 +1,6538 @@
+{
+  "generatedAt": "2026-06-19T09:47:00",
+  "period": {
+    "start": "2024-01",
+    "end": "2026-05"
+  },
+  "months": [
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05"
+  ],
+  "views": {
+    "All": {
+      "summary": {
+        "transactions": 1893,
+        "inflows": 119742.74,
+        "outflows": 92097.31,
+        "retained": 27645.43,
+        "savingsRate": 0.2309,
+        "totalSpend": 52591.25,
+        "investments": 8325.63,
+        "transfers": 31180.43,
+        "cashInRows": 75,
+        "cashOutRows": 1734
+      },
+      "allocationLinks": [
+        {
+          "source": "Interest",
+          "target": "Available Cash",
+          "value": 0.04
+        },
+        {
+          "source": "Other Income",
+          "target": "Available Cash",
+          "value": 615.83
+        },
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 118756.87
+        },
+        {
+          "source": "Tax Refund",
+          "target": "Available Cash",
+          "value": 370.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 52591.25
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 8325.63
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 31180.43
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 27645.43
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 1540.34
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 248.3
+        },
+        {
+          "source": "Total Spend",
+          "target": "Donations",
+          "value": 75.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Golf",
+          "value": 1248.08
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 3162.79
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 53.91
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 3342.27
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 1729.39
+        },
+        {
+          "source": "Total Spend",
+          "target": "Rent",
+          "value": 14989.08
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 9648.65
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 4544.39
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 1521.5
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 852.09
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 4610.24
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 5025.22
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Rent",
+          "amount": 14989.08
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 9648.65
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 5025.22
+        },
+        {
+          "bucket": "Travel",
+          "amount": 4610.24
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 4544.39
+        },
+        {
+          "bucket": "Misc",
+          "amount": 3342.27
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 3162.79
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 1729.39
+        },
+        {
+          "bucket": "Betting",
+          "amount": 1540.34
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 1521.5
+        },
+        {
+          "bucket": "Golf",
+          "amount": 1248.08
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 852.09
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 248.3
+        },
+        {
+          "bucket": "Donations",
+          "amount": 75.0
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 53.91
+        }
+      ]
+    },
+    "2024-02": {
+      "summary": {
+        "transactions": 121,
+        "inflows": 3636.44,
+        "outflows": 4486.16,
+        "retained": -849.72,
+        "savingsRate": -0.2337,
+        "totalSpend": 4382.66,
+        "investments": 0.0,
+        "transfers": 103.5,
+        "cashInRows": 2,
+        "cashOutRows": 114
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3636.44
+        },
+        {
+          "source": "Prior Cash Used",
+          "target": "Available Cash",
+          "value": 849.72
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 4382.66
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 103.5
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 43.38
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 70.69
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 296.95
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 1412.35
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 318.53
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 59.52
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 887.05
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 1294.19
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 1412.35
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 1294.19
+        },
+        {
+          "bucket": "Travel",
+          "amount": 887.05
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 318.53
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 296.95
+        },
+        {
+          "bucket": "Misc",
+          "amount": 70.69
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 59.52
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 43.38
+        }
+      ]
+    },
+    "2024-03": {
+      "summary": {
+        "transactions": 81,
+        "inflows": 3636.45,
+        "outflows": 1871.31,
+        "retained": 1765.14,
+        "savingsRate": 0.4854,
+        "totalSpend": 1045.65,
+        "investments": 0.0,
+        "transfers": 825.66,
+        "cashInRows": 2,
+        "cashOutRows": 77
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3636.45
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1045.65
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 825.66
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1765.14
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 10.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 88.05
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 64.91
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 29.98
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 255.55
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 88.74
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 102.6
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 100.49
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 305.33
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Uncategorized",
+          "amount": 305.33
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 255.55
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 102.6
+        },
+        {
+          "bucket": "Travel",
+          "amount": 100.49
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 88.74
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 88.05
+        },
+        {
+          "bucket": "Misc",
+          "amount": 64.91
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 29.98
+        },
+        {
+          "bucket": "Betting",
+          "amount": 10.0
+        }
+      ]
+    },
+    "2024-04": {
+      "summary": {
+        "transactions": 101,
+        "inflows": 3636.45,
+        "outflows": 2950.75,
+        "retained": 685.7,
+        "savingsRate": 0.1886,
+        "totalSpend": 2415.45,
+        "investments": 0.0,
+        "transfers": 535.3,
+        "cashInRows": 2,
+        "cashOutRows": 95
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3636.45
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 2415.45
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 535.3
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 685.7
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 25.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Golf",
+          "value": 285.5
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 26.16
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 20.27
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 152.93
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 694.03
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 161.14
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 491.68
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 16.05
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 353.9
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 188.79
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 694.03
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 491.68
+        },
+        {
+          "bucket": "Travel",
+          "amount": 353.9
+        },
+        {
+          "bucket": "Golf",
+          "amount": 285.5
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 188.79
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 161.14
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 152.93
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 26.16
+        },
+        {
+          "bucket": "Betting",
+          "amount": 25.0
+        },
+        {
+          "bucket": "Misc",
+          "amount": 20.27
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 16.05
+        }
+      ]
+    },
+    "2024-05": {
+      "summary": {
+        "transactions": 65,
+        "inflows": 5454.66,
+        "outflows": 2780.43,
+        "retained": 2674.23,
+        "savingsRate": 0.4903,
+        "totalSpend": 1464.63,
+        "investments": 0.0,
+        "transfers": 1315.8,
+        "cashInRows": 3,
+        "cashOutRows": 54
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 5454.66
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1464.63
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 1315.8
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 2674.23
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 100.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Golf",
+          "value": 702.45
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 94.89
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 15.74
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 114.91
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 124.54
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 22.59
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 125.71
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 163.8
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Golf",
+          "amount": 702.45
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 163.8
+        },
+        {
+          "bucket": "Travel",
+          "amount": 125.71
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 124.54
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 114.91
+        },
+        {
+          "bucket": "Betting",
+          "amount": 100.0
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 94.89
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 22.59
+        },
+        {
+          "bucket": "Misc",
+          "amount": 15.74
+        }
+      ]
+    },
+    "2024-06": {
+      "summary": {
+        "transactions": 45,
+        "inflows": 3636.45,
+        "outflows": 958.06,
+        "retained": 2678.39,
+        "savingsRate": 0.7365,
+        "totalSpend": 540.52,
+        "investments": 0.0,
+        "transfers": 417.54,
+        "cashInRows": 2,
+        "cashOutRows": 41
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3636.45
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 540.52
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 417.54
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 2678.39
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 25.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Golf",
+          "value": 42.3
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 28.64
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 65.98
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 20.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 200.91
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 14.97
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 66.48
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 76.24
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 200.91
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 76.24
+        },
+        {
+          "bucket": "Travel",
+          "amount": 66.48
+        },
+        {
+          "bucket": "Misc",
+          "amount": 65.98
+        },
+        {
+          "bucket": "Golf",
+          "amount": 42.3
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 28.64
+        },
+        {
+          "bucket": "Betting",
+          "amount": 25.0
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 20.0
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 14.97
+        }
+      ]
+    },
+    "2024-07": {
+      "summary": {
+        "transactions": 50,
+        "inflows": 4155.58,
+        "outflows": 1575.63,
+        "retained": 2579.95,
+        "savingsRate": 0.6208,
+        "totalSpend": 1240.63,
+        "investments": 0.0,
+        "transfers": 335.0,
+        "cashInRows": 2,
+        "cashOutRows": 46
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 4155.58
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1240.63
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 335.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 2579.95
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Golf",
+          "value": 30.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 48.26
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 30.38
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 596.35
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 85.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 16.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 307.82
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 126.76
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 596.35
+        },
+        {
+          "bucket": "Travel",
+          "amount": 307.82
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 126.76
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 85.0
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 48.26
+        },
+        {
+          "bucket": "Misc",
+          "amount": 30.38
+        },
+        {
+          "bucket": "Golf",
+          "amount": 30.0
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 16.06
+        }
+      ]
+    },
+    "2024-08": {
+      "summary": {
+        "transactions": 48,
+        "inflows": 3636.45,
+        "outflows": 2582.7,
+        "retained": 1053.75,
+        "savingsRate": 0.2898,
+        "totalSpend": 1559.36,
+        "investments": 0.0,
+        "transfers": 1023.34,
+        "cashInRows": 2,
+        "cashOutRows": 43
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3636.45
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1559.36
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 1023.34
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1053.75
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 100.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 119.66
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 94.23
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 900.18
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 75.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 26.94
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 83.67
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 159.68
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 900.18
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 159.68
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 119.66
+        },
+        {
+          "bucket": "Betting",
+          "amount": 100.0
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 94.23
+        },
+        {
+          "bucket": "Travel",
+          "amount": 83.67
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 75.0
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 26.94
+        }
+      ]
+    },
+    "2024-09": {
+      "summary": {
+        "transactions": 81,
+        "inflows": 3636.44,
+        "outflows": 2023.24,
+        "retained": 1613.2,
+        "savingsRate": 0.4436,
+        "totalSpend": 1079.36,
+        "investments": 0.0,
+        "transfers": 943.88,
+        "cashInRows": 2,
+        "cashOutRows": 76
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3636.44
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1079.36
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 943.88
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1613.2
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 339.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 41.96
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 26.93
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 62.46
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 224.25
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 85.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 16.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 113.94
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 169.76
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Betting",
+          "amount": 339.0
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 224.25
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 169.76
+        },
+        {
+          "bucket": "Travel",
+          "amount": 113.94
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 85.0
+        },
+        {
+          "bucket": "Misc",
+          "amount": 62.46
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 41.96
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 26.93
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 16.06
+        }
+      ]
+    },
+    "2024-10": {
+      "summary": {
+        "transactions": 56,
+        "inflows": 3636.44,
+        "outflows": 1413.72,
+        "retained": 2222.72,
+        "savingsRate": 0.6112,
+        "totalSpend": 948.33,
+        "investments": 0.0,
+        "transfers": 465.39,
+        "cashInRows": 2,
+        "cashOutRows": 51
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3636.44
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 948.33
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 465.39
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 2222.72
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 135.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 43.03
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 108.65
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 10.51
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 452.18
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 16.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 75.78
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 107.12
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 452.18
+        },
+        {
+          "bucket": "Betting",
+          "amount": 135.0
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 108.65
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 107.12
+        },
+        {
+          "bucket": "Travel",
+          "amount": 75.78
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 43.03
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 16.06
+        },
+        {
+          "bucket": "Misc",
+          "amount": 10.51
+        }
+      ]
+    },
+    "2024-11": {
+      "summary": {
+        "transactions": 88,
+        "inflows": 5715.36,
+        "outflows": 4765.14,
+        "retained": 950.22,
+        "savingsRate": 0.1663,
+        "totalSpend": 1477.7,
+        "investments": 3215.0,
+        "transfers": 72.44,
+        "cashInRows": 3,
+        "cashOutRows": 78
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 5715.36
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1477.7
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 3215.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 72.44
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 950.22
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 10.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 0.93
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 147.74
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 152.84
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 40.97
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 298.6
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 231.68
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 16.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 87.52
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 491.36
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Uncategorized",
+          "amount": 491.36
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 298.6
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 231.68
+        },
+        {
+          "bucket": "Misc",
+          "amount": 152.84
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 147.74
+        },
+        {
+          "bucket": "Travel",
+          "amount": 87.52
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 40.97
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 16.06
+        },
+        {
+          "bucket": "Betting",
+          "amount": 10.0
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 0.93
+        }
+      ]
+    },
+    "2024-12": {
+      "summary": {
+        "transactions": 73,
+        "inflows": 3636.49,
+        "outflows": 4108.2,
+        "retained": -471.71,
+        "savingsRate": -0.1297,
+        "totalSpend": 1391.24,
+        "investments": 2500.0,
+        "transfers": 216.96,
+        "cashInRows": 3,
+        "cashOutRows": 66
+      },
+      "allocationLinks": [
+        {
+          "source": "Interest",
+          "target": "Available Cash",
+          "value": 0.04
+        },
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3636.45
+        },
+        {
+          "source": "Prior Cash Used",
+          "target": "Available Cash",
+          "value": 471.71
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1391.24
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 2500.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 216.96
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 105.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 6.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 137.25
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 9.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 283.42
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 595.96
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 2.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 120.86
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 130.7
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Shopping",
+          "amount": 595.96
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 283.42
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 137.25
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 130.7
+        },
+        {
+          "bucket": "Travel",
+          "amount": 120.86
+        },
+        {
+          "bucket": "Betting",
+          "amount": 105.0
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 9.0
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 6.06
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 2.99
+        }
+      ]
+    },
+    "2025-01": {
+      "summary": {
+        "transactions": 89,
+        "inflows": 3640.6,
+        "outflows": 2208.17,
+        "retained": 1432.43,
+        "savingsRate": 0.3935,
+        "totalSpend": 1525.13,
+        "investments": 0.0,
+        "transfers": 683.04,
+        "cashInRows": 2,
+        "cashOutRows": 84
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3640.6
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1525.13
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 683.04
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1432.43
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 60.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 10.39
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 316.15
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 52.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 63.83
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 429.65
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 73.49
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 175.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 13.07
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 191.6
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 139.95
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 429.65
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 316.15
+        },
+        {
+          "bucket": "Travel",
+          "amount": 191.6
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 175.0
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 139.95
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 73.49
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 63.83
+        },
+        {
+          "bucket": "Betting",
+          "amount": 60.0
+        },
+        {
+          "bucket": "Misc",
+          "amount": 52.0
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 13.07
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 10.39
+        }
+      ]
+    },
+    "2025-02": {
+      "summary": {
+        "transactions": 99,
+        "inflows": 3641.98,
+        "outflows": 2434.98,
+        "retained": 1207.0,
+        "savingsRate": 0.3314,
+        "totalSpend": 1727.58,
+        "investments": 0.0,
+        "transfers": 707.4,
+        "cashInRows": 2,
+        "cashOutRows": 95
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3641.98
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1727.58
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 707.4
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1207.0
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 54.89
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 11.71
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 136.42
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 23.22
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 88.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 553.16
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 39.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 189.35
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 16.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 276.36
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 337.43
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 553.16
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 337.43
+        },
+        {
+          "bucket": "Travel",
+          "amount": 276.36
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 189.35
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 136.42
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 88.99
+        },
+        {
+          "bucket": "Betting",
+          "amount": 54.89
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 39.99
+        },
+        {
+          "bucket": "Misc",
+          "amount": 23.22
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 16.06
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 11.71
+        }
+      ]
+    },
+    "2025-03": {
+      "summary": {
+        "transactions": 89,
+        "inflows": 3641.96,
+        "outflows": 1828.83,
+        "retained": 1813.13,
+        "savingsRate": 0.4978,
+        "totalSpend": 1326.69,
+        "investments": 0.0,
+        "transfers": 502.14,
+        "cashInRows": 2,
+        "cashOutRows": 85
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3641.96
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1326.69
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 502.14
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1813.13
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 32.78
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 4.89
+        },
+        {
+          "source": "Total Spend",
+          "target": "Golf",
+          "value": 17.56
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 224.3
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 16.94
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 554.69
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 12.68
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 28.55
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 16.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 311.24
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 107.0
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 554.69
+        },
+        {
+          "bucket": "Travel",
+          "amount": 311.24
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 224.3
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 107.0
+        },
+        {
+          "bucket": "Betting",
+          "amount": 32.78
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 28.55
+        },
+        {
+          "bucket": "Golf",
+          "amount": 17.56
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 16.94
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 16.06
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 12.68
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 4.89
+        }
+      ]
+    },
+    "2025-04": {
+      "summary": {
+        "transactions": 78,
+        "inflows": 3902.07,
+        "outflows": 1859.07,
+        "retained": 2043.0,
+        "savingsRate": 0.5236,
+        "totalSpend": 1314.38,
+        "investments": 0.0,
+        "transfers": 544.69,
+        "cashInRows": 4,
+        "cashOutRows": 73
+      },
+      "allocationLinks": [
+        {
+          "source": "Other Income",
+          "target": "Available Cash",
+          "value": 200.0
+        },
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3702.07
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1314.38
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 544.69
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 2043.0
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 21.78
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 4.89
+        },
+        {
+          "source": "Total Spend",
+          "target": "Golf",
+          "value": 25.02
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 148.82
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 54.9
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 69.08
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 384.45
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 35.25
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 36.15
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 16.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 262.19
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 255.79
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 384.45
+        },
+        {
+          "bucket": "Travel",
+          "amount": 262.19
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 255.79
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 148.82
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 69.08
+        },
+        {
+          "bucket": "Misc",
+          "amount": 54.9
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 36.15
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 35.25
+        },
+        {
+          "bucket": "Golf",
+          "amount": 25.02
+        },
+        {
+          "bucket": "Betting",
+          "amount": 21.78
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 16.06
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 4.89
+        }
+      ]
+    },
+    "2025-05": {
+      "summary": {
+        "transactions": 70,
+        "inflows": 5591.72,
+        "outflows": 1620.34,
+        "retained": 3971.38,
+        "savingsRate": 0.7102,
+        "totalSpend": 1136.43,
+        "investments": 0.0,
+        "transfers": 483.91,
+        "cashInRows": 3,
+        "cashOutRows": 64
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 5591.72
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1136.43
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 483.91
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 3971.38
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 21.08
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 4.89
+        },
+        {
+          "source": "Total Spend",
+          "target": "Golf",
+          "value": 75.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 199.39
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 21.5
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 549.51
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 36.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 134.65
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 94.35
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 549.51
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 199.39
+        },
+        {
+          "bucket": "Travel",
+          "amount": 134.65
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 94.35
+        },
+        {
+          "bucket": "Golf",
+          "amount": 75.0
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 36.06
+        },
+        {
+          "bucket": "Misc",
+          "amount": 21.5
+        },
+        {
+          "bucket": "Betting",
+          "amount": 21.08
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 4.89
+        }
+      ]
+    },
+    "2025-06": {
+      "summary": {
+        "transactions": 68,
+        "inflows": 3727.81,
+        "outflows": 2614.76,
+        "retained": 1113.05,
+        "savingsRate": 0.2986,
+        "totalSpend": 2103.63,
+        "investments": 0.0,
+        "transfers": 511.13,
+        "cashInRows": 2,
+        "cashOutRows": 64
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3727.81
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 2103.63
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 511.13
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1113.05
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Golf",
+          "value": 70.25
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 123.05
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 76.61
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 41.6
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 263.84
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 1084.16
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 96.77
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 36.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 121.71
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 189.58
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Shopping",
+          "amount": 1084.16
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 263.84
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 189.58
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 123.05
+        },
+        {
+          "bucket": "Travel",
+          "amount": 121.71
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 96.77
+        },
+        {
+          "bucket": "Misc",
+          "amount": 76.61
+        },
+        {
+          "bucket": "Golf",
+          "amount": 70.25
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 41.6
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 36.06
+        }
+      ]
+    },
+    "2025-07": {
+      "summary": {
+        "transactions": 74,
+        "inflows": 3727.82,
+        "outflows": 3807.53,
+        "retained": -79.71,
+        "savingsRate": -0.0214,
+        "totalSpend": 1232.0,
+        "investments": 1000.0,
+        "transfers": 1575.53,
+        "cashInRows": 2,
+        "cashOutRows": 71
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3727.82
+        },
+        {
+          "source": "Prior Cash Used",
+          "target": "Available Cash",
+          "value": 79.71
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1232.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 1000.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 1575.53
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 165.19
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 13.71
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 61.85
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 470.86
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 17.14
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 80.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 36.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 96.33
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 290.86
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 470.86
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 290.86
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 165.19
+        },
+        {
+          "bucket": "Travel",
+          "amount": 96.33
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 80.0
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 61.85
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 36.06
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 17.14
+        },
+        {
+          "bucket": "Misc",
+          "amount": 13.71
+        }
+      ]
+    },
+    "2025-08": {
+      "summary": {
+        "transactions": 58,
+        "inflows": 3727.81,
+        "outflows": 1969.98,
+        "retained": 1757.83,
+        "savingsRate": 0.4715,
+        "totalSpend": 1145.5,
+        "investments": 510.0,
+        "transfers": 314.48,
+        "cashInRows": 2,
+        "cashOutRows": 54
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3727.81
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1145.5
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 510.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 314.48
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1757.83
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 37.79
+        },
+        {
+          "source": "Total Spend",
+          "target": "Donations",
+          "value": 50.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 45.6
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 45.25
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 334.45
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 420.77
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 36.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 111.63
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 63.95
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Shopping",
+          "amount": 420.77
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 334.45
+        },
+        {
+          "bucket": "Travel",
+          "amount": 111.63
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 63.95
+        },
+        {
+          "bucket": "Donations",
+          "amount": 50.0
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 45.6
+        },
+        {
+          "bucket": "Misc",
+          "amount": 45.25
+        },
+        {
+          "bucket": "Betting",
+          "amount": 37.79
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 36.06
+        }
+      ]
+    },
+    "2025-09": {
+      "summary": {
+        "transactions": 79,
+        "inflows": 3727.82,
+        "outflows": 4241.06,
+        "retained": -513.24,
+        "savingsRate": -0.1377,
+        "totalSpend": 2827.48,
+        "investments": 0.0,
+        "transfers": 1413.58,
+        "cashInRows": 2,
+        "cashOutRows": 73
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 3727.82
+        },
+        {
+          "source": "Prior Cash Used",
+          "target": "Available Cash",
+          "value": 513.24
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 2827.48
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 1413.58
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 10.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 244.22
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 5.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 321.56
+        },
+        {
+          "source": "Total Spend",
+          "target": "Rent",
+          "value": 1906.26
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 103.35
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 147.64
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 36.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 52.4
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Rent",
+          "amount": 1906.26
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 321.56
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 244.22
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 147.64
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 103.35
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 52.4
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 36.06
+        },
+        {
+          "bucket": "Betting",
+          "amount": 10.0
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 5.99
+        }
+      ]
+    },
+    "2025-10": {
+      "summary": {
+        "transactions": 57,
+        "inflows": 6196.38,
+        "outflows": 2962.29,
+        "retained": 3234.09,
+        "savingsRate": 0.5219,
+        "totalSpend": 638.9,
+        "investments": 500.0,
+        "transfers": 1823.39,
+        "cashInRows": 3,
+        "cashOutRows": 52
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 6196.38
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 638.9
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 500.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 1823.39
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 3234.09
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 128.36
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 93.94
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 5.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 31.66
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 140.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 102.09
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 57.33
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 9.65
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 69.88
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 140.0
+        },
+        {
+          "bucket": "Betting",
+          "amount": 128.36
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 102.09
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 93.94
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 69.88
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 57.33
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 31.66
+        },
+        {
+          "bucket": "Travel",
+          "amount": 9.65
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 5.99
+        }
+      ]
+    },
+    "2025-11": {
+      "summary": {
+        "transactions": 45,
+        "inflows": 4285.84,
+        "outflows": 3099.01,
+        "retained": 1186.83,
+        "savingsRate": 0.2769,
+        "totalSpend": 1292.56,
+        "investments": 0.0,
+        "transfers": 1806.45,
+        "cashInRows": 2,
+        "cashOutRows": 41
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 4285.84
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 1292.56
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 1806.45
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1186.83
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 108.01
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 24.46
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 5.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 65.48
+        },
+        {
+          "source": "Total Spend",
+          "target": "Rent",
+          "value": 797.38
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 81.42
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 98.5
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 62.33
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 48.99
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Rent",
+          "amount": 797.38
+        },
+        {
+          "bucket": "Betting",
+          "amount": 108.01
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 98.5
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 81.42
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 65.48
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 62.33
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 48.99
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 24.46
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 5.99
+        }
+      ]
+    },
+    "2025-12": {
+      "summary": {
+        "transactions": 45,
+        "inflows": 4287.77,
+        "outflows": 4844.77,
+        "retained": -557.0,
+        "savingsRate": -0.1299,
+        "totalSpend": 2324.71,
+        "investments": 5.63,
+        "transfers": 2514.43,
+        "cashInRows": 4,
+        "cashOutRows": 40
+      },
+      "allocationLinks": [
+        {
+          "source": "Other Income",
+          "target": "Available Cash",
+          "value": 50.0
+        },
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 4237.77
+        },
+        {
+          "source": "Prior Cash Used",
+          "target": "Available Cash",
+          "value": 557.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 2324.71
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 5.63
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 2514.43
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 135.33
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 69.22
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 5.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 3.65
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 15.08
+        },
+        {
+          "source": "Total Spend",
+          "target": "Rent",
+          "value": 1798.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 47.96
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 38.15
+        },
+        {
+          "source": "Total Spend",
+          "target": "Sports Recreation",
+          "value": 179.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 32.33
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Rent",
+          "amount": 1798.0
+        },
+        {
+          "bucket": "Sports Recreation",
+          "amount": 179.0
+        },
+        {
+          "bucket": "Betting",
+          "amount": 135.33
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 69.22
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 47.96
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 38.15
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 32.33
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 15.08
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 5.99
+        },
+        {
+          "bucket": "Misc",
+          "amount": 3.65
+        }
+      ]
+    },
+    "2026-01": {
+      "summary": {
+        "transactions": 51,
+        "inflows": 4333.53,
+        "outflows": 4726.51,
+        "retained": -392.98,
+        "savingsRate": -0.0907,
+        "totalSpend": 2537.09,
+        "investments": 500.0,
+        "transfers": 1689.42,
+        "cashInRows": 6,
+        "cashOutRows": 42
+      },
+      "allocationLinks": [
+        {
+          "source": "Other Income",
+          "target": "Available Cash",
+          "value": 88.91
+        },
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 4244.62
+        },
+        {
+          "source": "Prior Cash Used",
+          "target": "Available Cash",
+          "value": 392.98
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 2537.09
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 500.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 1689.42
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 27.26
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 1.19
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 133.93
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 5.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 119.69
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 94.72
+        },
+        {
+          "source": "Total Spend",
+          "target": "Rent",
+          "value": 1798.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 28.82
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 221.14
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 16.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 47.73
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 42.56
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Rent",
+          "amount": 1798.0
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 221.14
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 133.93
+        },
+        {
+          "bucket": "Misc",
+          "amount": 119.69
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 94.72
+        },
+        {
+          "bucket": "Travel",
+          "amount": 47.73
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 42.56
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 28.82
+        },
+        {
+          "bucket": "Betting",
+          "amount": 27.26
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 16.06
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 5.99
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 1.19
+        }
+      ]
+    },
+    "2026-02": {
+      "summary": {
+        "transactions": 44,
+        "inflows": 4244.6,
+        "outflows": 9179.41,
+        "retained": -4934.81,
+        "savingsRate": -1.1626,
+        "totalSpend": 7211.99,
+        "investments": 0.0,
+        "transfers": 1967.42,
+        "cashInRows": 2,
+        "cashOutRows": 40
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 4244.6
+        },
+        {
+          "source": "Prior Cash Used",
+          "target": "Available Cash",
+          "value": 4934.81
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 7211.99
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 1967.42
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Betting",
+          "value": 54.06
+        },
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 1.12
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 70.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 5.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 2321.97
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 11.5
+        },
+        {
+          "source": "Total Spend",
+          "target": "Rent",
+          "value": 3396.75
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 107.15
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 441.58
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 32.33
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 699.82
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 69.72
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Rent",
+          "amount": 3396.75
+        },
+        {
+          "bucket": "Misc",
+          "amount": 2321.97
+        },
+        {
+          "bucket": "Travel",
+          "amount": 699.82
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 441.58
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 107.15
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 70.0
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 69.72
+        },
+        {
+          "bucket": "Betting",
+          "amount": 54.06
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 32.33
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 11.5
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 5.99
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 1.12
+        }
+      ]
+    },
+    "2026-03": {
+      "summary": {
+        "transactions": 47,
+        "inflows": 5385.34,
+        "outflows": 4520.95,
+        "retained": 864.39,
+        "savingsRate": 0.1605,
+        "totalSpend": 2247.74,
+        "investments": 25.0,
+        "transfers": 2248.21,
+        "cashInRows": 3,
+        "cashOutRows": 39
+      },
+      "allocationLinks": [
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 5385.34
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 2247.74
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 25.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 2248.21
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 864.39
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 59.29
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 85.96
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 5.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 32.43
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 71.43
+        },
+        {
+          "source": "Total Spend",
+          "target": "Rent",
+          "value": 1698.38
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 78.67
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 134.02
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 33.42
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 13.83
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 34.32
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Rent",
+          "amount": 1698.38
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 134.02
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 85.96
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 78.67
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 71.43
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 59.29
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 34.32
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 33.42
+        },
+        {
+          "bucket": "Misc",
+          "amount": 32.43
+        },
+        {
+          "bucket": "Travel",
+          "amount": 13.83
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 5.99
+        }
+      ]
+    },
+    "2026-04": {
+      "summary": {
+        "transactions": 39,
+        "inflows": 4286.23,
+        "outflows": 5370.37,
+        "retained": -1084.14,
+        "savingsRate": -0.2529,
+        "totalSpend": 2103.72,
+        "investments": 70.0,
+        "transfers": 3196.65,
+        "cashInRows": 4,
+        "cashOutRows": 34
+      },
+      "allocationLinks": [
+        {
+          "source": "Other Income",
+          "target": "Available Cash",
+          "value": 40.0
+        },
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 4246.23
+        },
+        {
+          "source": "Prior Cash Used",
+          "target": "Available Cash",
+          "value": 1084.14
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 2103.72
+        },
+        {
+          "source": "Available Cash",
+          "target": "Investments / Savings",
+          "value": 70.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 3196.65
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 32.23
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 31.76
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 5.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 32.43
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 38.92
+        },
+        {
+          "source": "Total Spend",
+          "target": "Rent",
+          "value": 1798.37
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 30.52
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 85.37
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 33.42
+        },
+        {
+          "source": "Total Spend",
+          "target": "Uncategorized",
+          "value": 14.71
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Rent",
+          "amount": 1798.37
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 85.37
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 38.92
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 33.42
+        },
+        {
+          "bucket": "Misc",
+          "amount": 32.43
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 32.23
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 31.76
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 30.52
+        },
+        {
+          "bucket": "Uncategorized",
+          "amount": 14.71
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 5.99
+        }
+      ]
+    },
+    "2026-05": {
+      "summary": {
+        "transactions": 52,
+        "inflows": 6976.25,
+        "outflows": 5293.94,
+        "retained": 1682.31,
+        "savingsRate": 0.2411,
+        "totalSpend": 2350.19,
+        "investments": 0.0,
+        "transfers": 2943.75,
+        "cashInRows": 5,
+        "cashOutRows": 42
+      },
+      "allocationLinks": [
+        {
+          "source": "Other Income",
+          "target": "Available Cash",
+          "value": 236.92
+        },
+        {
+          "source": "Payroll",
+          "target": "Available Cash",
+          "value": 6369.33
+        },
+        {
+          "source": "Tax Refund",
+          "target": "Available Cash",
+          "value": 370.0
+        },
+        {
+          "source": "Available Cash",
+          "target": "Total Spend",
+          "value": 2350.19
+        },
+        {
+          "source": "Available Cash",
+          "target": "Transfers",
+          "value": 2943.75
+        },
+        {
+          "source": "Available Cash",
+          "target": "Retained Earnings",
+          "value": 1682.31
+        }
+      ],
+      "spendLinks": [
+        {
+          "source": "Total Spend",
+          "target": "Card Fees",
+          "value": 25.72
+        },
+        {
+          "source": "Total Spend",
+          "target": "Donations",
+          "value": 25.0
+        },
+        {
+          "source": "Total Spend",
+          "target": "Groceries",
+          "value": 180.77
+        },
+        {
+          "source": "Total Spend",
+          "target": "Insurance",
+          "value": 5.99
+        },
+        {
+          "source": "Total Spend",
+          "target": "Misc",
+          "value": 51.13
+        },
+        {
+          "source": "Total Spend",
+          "target": "Parking Transport",
+          "value": 92.69
+        },
+        {
+          "source": "Total Spend",
+          "target": "Rent",
+          "value": 1795.94
+        },
+        {
+          "source": "Total Spend",
+          "target": "Restaurants Bars",
+          "value": 57.42
+        },
+        {
+          "source": "Total Spend",
+          "target": "Shopping",
+          "value": 71.83
+        },
+        {
+          "source": "Total Spend",
+          "target": "Subscriptions",
+          "value": 33.42
+        },
+        {
+          "source": "Total Spend",
+          "target": "Travel",
+          "value": 10.28
+        }
+      ],
+      "spendBreakdown": [
+        {
+          "bucket": "Rent",
+          "amount": 1795.94
+        },
+        {
+          "bucket": "Groceries",
+          "amount": 180.77
+        },
+        {
+          "bucket": "Parking Transport",
+          "amount": 92.69
+        },
+        {
+          "bucket": "Shopping",
+          "amount": 71.83
+        },
+        {
+          "bucket": "Restaurants Bars",
+          "amount": 57.42
+        },
+        {
+          "bucket": "Misc",
+          "amount": 51.13
+        },
+        {
+          "bucket": "Subscriptions",
+          "amount": 33.42
+        },
+        {
+          "bucket": "Card Fees",
+          "amount": 25.72
+        },
+        {
+          "bucket": "Donations",
+          "amount": 25.0
+        },
+        {
+          "bucket": "Travel",
+          "amount": 10.28
+        },
+        {
+          "bucket": "Insurance",
+          "amount": 5.99
+        }
+      ]
+    }
+  },
+  "monthly": [
+    {
+      "month": "2024-02",
+      "inflows": 3636.44,
+      "outflows": 4486.16,
+      "retained": -849.72,
+      "totalSpend": 4382.66,
+      "savingsRate": -0.2337
+    },
+    {
+      "month": "2024-03",
+      "inflows": 3636.45,
+      "outflows": 1871.31,
+      "retained": 1765.14,
+      "totalSpend": 1045.65,
+      "savingsRate": 0.4854
+    },
+    {
+      "month": "2024-04",
+      "inflows": 3636.45,
+      "outflows": 2950.75,
+      "retained": 685.7,
+      "totalSpend": 2415.45,
+      "savingsRate": 0.1886
+    },
+    {
+      "month": "2024-05",
+      "inflows": 5454.66,
+      "outflows": 2780.43,
+      "retained": 2674.23,
+      "totalSpend": 1464.63,
+      "savingsRate": 0.4903
+    },
+    {
+      "month": "2024-06",
+      "inflows": 3636.45,
+      "outflows": 958.06,
+      "retained": 2678.39,
+      "totalSpend": 540.52,
+      "savingsRate": 0.7365
+    },
+    {
+      "month": "2024-07",
+      "inflows": 4155.58,
+      "outflows": 1575.63,
+      "retained": 2579.95,
+      "totalSpend": 1240.63,
+      "savingsRate": 0.6208
+    },
+    {
+      "month": "2024-08",
+      "inflows": 3636.45,
+      "outflows": 2582.7,
+      "retained": 1053.75,
+      "totalSpend": 1559.36,
+      "savingsRate": 0.2898
+    },
+    {
+      "month": "2024-09",
+      "inflows": 3636.44,
+      "outflows": 2023.24,
+      "retained": 1613.2,
+      "totalSpend": 1079.36,
+      "savingsRate": 0.4436
+    },
+    {
+      "month": "2024-10",
+      "inflows": 3636.44,
+      "outflows": 1413.72,
+      "retained": 2222.72,
+      "totalSpend": 948.33,
+      "savingsRate": 0.6112
+    },
+    {
+      "month": "2024-11",
+      "inflows": 5715.36,
+      "outflows": 4765.14,
+      "retained": 950.22,
+      "totalSpend": 1477.7,
+      "savingsRate": 0.1663
+    },
+    {
+      "month": "2024-12",
+      "inflows": 3636.49,
+      "outflows": 4108.2,
+      "retained": -471.71,
+      "totalSpend": 1391.24,
+      "savingsRate": -0.1297
+    },
+    {
+      "month": "2025-01",
+      "inflows": 3640.6,
+      "outflows": 2208.17,
+      "retained": 1432.43,
+      "totalSpend": 1525.13,
+      "savingsRate": 0.3935
+    },
+    {
+      "month": "2025-02",
+      "inflows": 3641.98,
+      "outflows": 2434.98,
+      "retained": 1207.0,
+      "totalSpend": 1727.58,
+      "savingsRate": 0.3314
+    },
+    {
+      "month": "2025-03",
+      "inflows": 3641.96,
+      "outflows": 1828.83,
+      "retained": 1813.13,
+      "totalSpend": 1326.69,
+      "savingsRate": 0.4978
+    },
+    {
+      "month": "2025-04",
+      "inflows": 3902.07,
+      "outflows": 1859.07,
+      "retained": 2043.0,
+      "totalSpend": 1314.38,
+      "savingsRate": 0.5236
+    },
+    {
+      "month": "2025-05",
+      "inflows": 5591.72,
+      "outflows": 1620.34,
+      "retained": 3971.38,
+      "totalSpend": 1136.43,
+      "savingsRate": 0.7102
+    },
+    {
+      "month": "2025-06",
+      "inflows": 3727.81,
+      "outflows": 2614.76,
+      "retained": 1113.05,
+      "totalSpend": 2103.63,
+      "savingsRate": 0.2986
+    },
+    {
+      "month": "2025-07",
+      "inflows": 3727.82,
+      "outflows": 3807.53,
+      "retained": -79.71,
+      "totalSpend": 1232.0,
+      "savingsRate": -0.0214
+    },
+    {
+      "month": "2025-08",
+      "inflows": 3727.81,
+      "outflows": 1969.98,
+      "retained": 1757.83,
+      "totalSpend": 1145.5,
+      "savingsRate": 0.4715
+    },
+    {
+      "month": "2025-09",
+      "inflows": 3727.82,
+      "outflows": 4241.06,
+      "retained": -513.24,
+      "totalSpend": 2827.48,
+      "savingsRate": -0.1377
+    },
+    {
+      "month": "2025-10",
+      "inflows": 6196.38,
+      "outflows": 2962.29,
+      "retained": 3234.09,
+      "totalSpend": 638.9,
+      "savingsRate": 0.5219
+    },
+    {
+      "month": "2025-11",
+      "inflows": 4285.84,
+      "outflows": 3099.01,
+      "retained": 1186.83,
+      "totalSpend": 1292.56,
+      "savingsRate": 0.2769
+    },
+    {
+      "month": "2025-12",
+      "inflows": 4287.77,
+      "outflows": 4844.77,
+      "retained": -557.0,
+      "totalSpend": 2324.71,
+      "savingsRate": -0.1299
+    },
+    {
+      "month": "2026-01",
+      "inflows": 4333.53,
+      "outflows": 4726.51,
+      "retained": -392.98,
+      "totalSpend": 2537.09,
+      "savingsRate": -0.0907
+    },
+    {
+      "month": "2026-02",
+      "inflows": 4244.6,
+      "outflows": 9179.41,
+      "retained": -4934.81,
+      "totalSpend": 7211.99,
+      "savingsRate": -1.1626
+    },
+    {
+      "month": "2026-03",
+      "inflows": 5385.34,
+      "outflows": 4520.95,
+      "retained": 864.39,
+      "totalSpend": 2247.74,
+      "savingsRate": 0.1605
+    },
+    {
+      "month": "2026-04",
+      "inflows": 4286.23,
+      "outflows": 5370.37,
+      "retained": -1084.14,
+      "totalSpend": 2103.72,
+      "savingsRate": -0.2529
+    },
+    {
+      "month": "2026-05",
+      "inflows": 6976.25,
+      "outflows": 5293.94,
+      "retained": 1682.31,
+      "totalSpend": 2350.19,
+      "savingsRate": 0.2411
+    }
+  ],
+  "categoryMonth": [
+    {
+      "month": "2024-02",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 1412.35
+    },
+    {
+      "month": "2024-02",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 1294.19
+    },
+    {
+      "month": "2024-02",
+      "bucket": "Lifestyle / Travel",
+      "amount": 887.05
+    },
+    {
+      "month": "2024-02",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 318.53
+    },
+    {
+      "month": "2024-02",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 296.95
+    },
+    {
+      "month": "2024-02",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 103.5
+    },
+    {
+      "month": "2024-02",
+      "bucket": "Lifestyle / Misc",
+      "amount": 70.69
+    },
+    {
+      "month": "2024-02",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 59.52
+    },
+    {
+      "month": "2024-02",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 43.38
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Transfers / Venmo",
+      "amount": 345.0
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 305.33
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 255.55
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 250.17
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 230.49
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 102.6
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Lifestyle / Travel",
+      "amount": 100.49
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 88.74
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 88.05
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Lifestyle / Misc",
+      "amount": 64.91
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 29.98
+    },
+    {
+      "month": "2024-03",
+      "bucket": "Lifestyle / Betting",
+      "amount": 10.0
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 694.03
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 491.68
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Travel",
+      "amount": 353.9
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Golf",
+      "amount": 285.5
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 188.79
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 186.5
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 180.8
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Transfers / Venmo",
+      "amount": 168.0
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 161.14
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 152.93
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 26.16
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Betting",
+      "amount": 25.0
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Misc",
+      "amount": 20.27
+    },
+    {
+      "month": "2024-04",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 16.05
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 1177.8
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Lifestyle / Golf",
+      "amount": 702.45
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 163.8
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Lifestyle / Travel",
+      "amount": 125.71
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 124.54
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 123.0
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 114.91
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Lifestyle / Betting",
+      "amount": 100.0
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 94.89
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 22.59
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Lifestyle / Misc",
+      "amount": 15.74
+    },
+    {
+      "month": "2024-05",
+      "bucket": "Transfers / Venmo",
+      "amount": 15.0
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 347.54
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 200.91
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 76.24
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Transfers / Venmo",
+      "amount": 70.0
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Lifestyle / Travel",
+      "amount": 66.48
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Lifestyle / Misc",
+      "amount": 65.98
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Lifestyle / Golf",
+      "amount": 42.3
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 28.64
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Lifestyle / Betting",
+      "amount": 25.0
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 20.0
+    },
+    {
+      "month": "2024-06",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 14.97
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 596.35
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Lifestyle / Travel",
+      "amount": 307.82
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 223.0
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 126.76
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 85.0
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Transfers / Venmo",
+      "amount": 72.0
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 48.26
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Transfers / P2P",
+      "amount": 40.0
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Lifestyle / Misc",
+      "amount": 30.38
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Lifestyle / Golf",
+      "amount": 30.0
+    },
+    {
+      "month": "2024-07",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 16.06
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 956.34
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 900.18
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 159.68
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 119.66
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Lifestyle / Betting",
+      "amount": 100.0
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 94.23
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Lifestyle / Travel",
+      "amount": 83.67
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 75.0
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 43.0
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 26.94
+    },
+    {
+      "month": "2024-08",
+      "bucket": "Transfers / Venmo",
+      "amount": 24.0
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 943.88
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Lifestyle / Betting",
+      "amount": 339.0
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 224.25
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 169.76
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Lifestyle / Travel",
+      "amount": 113.94
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 85.0
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Lifestyle / Misc",
+      "amount": 62.46
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 41.96
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 26.93
+    },
+    {
+      "month": "2024-09",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 16.06
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 452.18
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 402.39
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Lifestyle / Betting",
+      "amount": 135.0
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 108.65
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 107.12
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Lifestyle / Travel",
+      "amount": 75.78
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 63.0
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 43.03
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 16.06
+    },
+    {
+      "month": "2024-10",
+      "bucket": "Lifestyle / Misc",
+      "amount": 10.51
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Investments / Brokerage Deposit",
+      "amount": 3215.0
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 491.36
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 298.6
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 231.68
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Lifestyle / Misc",
+      "amount": 152.84
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 147.74
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Lifestyle / Travel",
+      "amount": 87.52
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 43.0
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 40.97
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 29.44
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 16.06
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Lifestyle / Betting",
+      "amount": 10.0
+    },
+    {
+      "month": "2024-11",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 0.93
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Investments / Brokerage Deposit",
+      "amount": 2500.0
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 595.96
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 283.42
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 137.25
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 130.7
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Transfers / Venmo",
+      "amount": 129.0
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Lifestyle / Travel",
+      "amount": 120.86
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Lifestyle / Betting",
+      "amount": 105.0
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 87.96
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 9.0
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 6.06
+    },
+    {
+      "month": "2024-12",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 2.99
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 448.27
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 429.65
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 316.15
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Lifestyle / Travel",
+      "amount": 191.6
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 175.0
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 143.5
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 139.95
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Transfers / Venmo",
+      "amount": 91.27
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 73.49
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 63.83
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Lifestyle / Betting",
+      "amount": 60.0
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Lifestyle / Misc",
+      "amount": 52.0
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 13.07
+    },
+    {
+      "month": "2025-01",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 10.39
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 684.4
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 553.16
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 337.43
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Lifestyle / Travel",
+      "amount": 276.36
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 189.35
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 136.42
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 88.99
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Lifestyle / Betting",
+      "amount": 54.89
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 39.99
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Lifestyle / Misc",
+      "amount": 23.22
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Transfers / Venmo",
+      "amount": 23.0
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 16.06
+    },
+    {
+      "month": "2025-02",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 11.71
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 554.69
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Lifestyle / Travel",
+      "amount": 311.24
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 295.64
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 224.3
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 146.5
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 107.0
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Transfers / Venmo",
+      "amount": 60.0
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Lifestyle / Betting",
+      "amount": 32.78
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 28.55
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Lifestyle / Golf",
+      "amount": 17.56
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 16.94
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 16.06
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 12.68
+    },
+    {
+      "month": "2025-03",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 4.89
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 504.69
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 384.45
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Travel",
+      "amount": 262.19
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 255.79
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 148.82
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 69.08
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Misc",
+      "amount": 54.9
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Transfers / Venmo",
+      "amount": 40.0
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 36.15
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 35.25
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Golf",
+      "amount": 25.02
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Betting",
+      "amount": 21.78
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 16.06
+    },
+    {
+      "month": "2025-04",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 4.89
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 549.51
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 360.31
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 199.39
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Lifestyle / Travel",
+      "amount": 134.65
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 123.6
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 94.35
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Lifestyle / Golf",
+      "amount": 75.0
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 36.06
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Lifestyle / Misc",
+      "amount": 21.5
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Lifestyle / Betting",
+      "amount": 21.08
+    },
+    {
+      "month": "2025-05",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 4.89
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 1084.16
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 428.13
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 263.84
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 189.58
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 123.05
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Lifestyle / Travel",
+      "amount": 121.71
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 96.77
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Lifestyle / Misc",
+      "amount": 76.61
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Lifestyle / Golf",
+      "amount": 70.25
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 60.0
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 41.6
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 36.06
+    },
+    {
+      "month": "2025-06",
+      "bucket": "Transfers / Venmo",
+      "amount": 23.0
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 1337.53
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Investments / Brokerage Deposit",
+      "amount": 1000.0
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 470.86
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 290.86
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 200.0
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 165.19
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Lifestyle / Travel",
+      "amount": 96.33
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 80.0
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 61.85
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Transfers / Venmo",
+      "amount": 38.0
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 36.06
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 17.14
+    },
+    {
+      "month": "2025-07",
+      "bucket": "Lifestyle / Misc",
+      "amount": 13.71
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Investments / Brokerage Deposit",
+      "amount": 510.0
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 420.77
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 334.45
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 314.48
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Lifestyle / Travel",
+      "amount": 111.63
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 63.95
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Lifestyle / Donations",
+      "amount": 50.0
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 45.6
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Lifestyle / Misc",
+      "amount": 45.25
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Lifestyle / Betting",
+      "amount": 37.79
+    },
+    {
+      "month": "2025-08",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 36.06
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Housing / Rent",
+      "amount": 1906.26
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 1065.38
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 321.56
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 244.22
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 180.0
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Transfers / Venmo",
+      "amount": 168.2
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 147.64
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 103.35
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 52.4
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 36.06
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Lifestyle / Betting",
+      "amount": 10.0
+    },
+    {
+      "month": "2025-09",
+      "bucket": "Lifestyle / Insurance",
+      "amount": 5.99
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 1598.93
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Investments / Brokerage Deposit",
+      "amount": 500.0
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 140.0
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Lifestyle / Betting",
+      "amount": 128.36
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Transfers / Venmo",
+      "amount": 124.46
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 102.09
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 100.0
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 93.94
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 69.88
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 57.33
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 31.66
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Lifestyle / Travel",
+      "amount": 9.65
+    },
+    {
+      "month": "2025-10",
+      "bucket": "Lifestyle / Insurance",
+      "amount": 5.99
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 1563.49
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Housing / Rent",
+      "amount": 797.38
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Transfers / Venmo",
+      "amount": 122.96
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 120.0
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Lifestyle / Betting",
+      "amount": 108.01
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 98.5
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 81.42
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 65.48
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 62.33
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 48.99
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 24.46
+    },
+    {
+      "month": "2025-11",
+      "bucket": "Lifestyle / Insurance",
+      "amount": 5.99
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Housing / Rent",
+      "amount": 1798.0
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 1166.89
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Transfers / Venmo",
+      "amount": 1154.54
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 193.0
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Lifestyle / Sports Recreation",
+      "amount": 179.0
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Lifestyle / Betting",
+      "amount": 135.33
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 69.22
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 47.96
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 38.15
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 32.33
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 15.08
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Lifestyle / Insurance",
+      "amount": 5.99
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Investments / Brokerage Deposit",
+      "amount": 5.63
+    },
+    {
+      "month": "2025-12",
+      "bucket": "Lifestyle / Misc",
+      "amount": 3.65
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Housing / Rent",
+      "amount": 1798.0
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 1370.4
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Investments / Brokerage Deposit",
+      "amount": 500.0
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 221.14
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Transfers / Venmo",
+      "amount": 219.02
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 133.93
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Lifestyle / Misc",
+      "amount": 119.69
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 100.0
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 94.72
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Lifestyle / Travel",
+      "amount": 47.73
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 42.56
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 28.82
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Lifestyle / Betting",
+      "amount": 27.26
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 16.06
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Lifestyle / Insurance",
+      "amount": 5.99
+    },
+    {
+      "month": "2026-01",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 1.19
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Housing / Rent",
+      "amount": 3396.75
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Lifestyle / Misc",
+      "amount": 2321.97
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 1723.92
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Lifestyle / Travel",
+      "amount": 699.82
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 441.58
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 243.5
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 107.15
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 70.0
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 69.72
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Lifestyle / Betting",
+      "amount": 54.06
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 32.33
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 11.5
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Lifestyle / Insurance",
+      "amount": 5.99
+    },
+    {
+      "month": "2026-02",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 1.12
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 2060.71
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Housing / Rent",
+      "amount": 1698.38
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 187.5
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 134.02
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 85.96
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 78.67
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 71.43
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 59.29
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 34.32
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 33.42
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Lifestyle / Misc",
+      "amount": 32.43
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Investments / Brokerage Deposit",
+      "amount": 25.0
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Lifestyle / Travel",
+      "amount": 13.83
+    },
+    {
+      "month": "2026-03",
+      "bucket": "Lifestyle / Insurance",
+      "amount": 5.99
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 2833.44
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Housing / Rent",
+      "amount": 1798.37
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Transfers / Venmo",
+      "amount": 236.96
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 126.25
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 85.37
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Investments / Brokerage Deposit",
+      "amount": 70.0
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 38.92
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 33.42
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Lifestyle / Misc",
+      "amount": 32.43
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 32.23
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 31.76
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 30.52
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Uncategorized / Uncategorized",
+      "amount": 14.71
+    },
+    {
+      "month": "2026-04",
+      "bucket": "Lifestyle / Insurance",
+      "amount": 5.99
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Transfers / Credit Card Payment",
+      "amount": 2515.88
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Housing / Rent",
+      "amount": 1795.94
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Lifestyle / Groceries",
+      "amount": 180.77
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Transfers / Venmo",
+      "amount": 157.62
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Transfers / Atm Cash",
+      "amount": 151.25
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Transfers / P2P",
+      "amount": 119.0
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Lifestyle / Parking Transport",
+      "amount": 92.69
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Lifestyle / Shopping",
+      "amount": 71.83
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Lifestyle / Restaurants Bars",
+      "amount": 57.42
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Lifestyle / Misc",
+      "amount": 51.13
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Lifestyle / Subscriptions",
+      "amount": 33.42
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Financial Fees / Card Fees",
+      "amount": 25.72
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Lifestyle / Donations",
+      "amount": 25.0
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Lifestyle / Travel",
+      "amount": 10.28
+    },
+    {
+      "month": "2026-05",
+      "bucket": "Lifestyle / Insurance",
+      "amount": 5.99
+    }
+  ],
+  "netWorth": {
+    "series": [
+      {
+        "month": "2022-01",
+        "netWorth": 1323.62
+      },
+      {
+        "month": "2022-02",
+        "netWorth": 1323.56
+      },
+      {
+        "month": "2022-03",
+        "netWorth": 499.57
+      },
+      {
+        "month": "2022-04",
+        "netWorth": 464.61
+      },
+      {
+        "month": "2022-05",
+        "netWorth": 3.44
+      },
+      {
+        "month": "2022-06",
+        "netWorth": 2.26
+      },
+      {
+        "month": "2022-09",
+        "netWorth": 882.05
+      },
+      {
+        "month": "2022-12",
+        "netWorth": 1360.06
+      },
+      {
+        "month": "2023-01",
+        "netWorth": 1001.46
+      },
+      {
+        "month": "2023-02",
+        "netWorth": 956.5
+      },
+      {
+        "month": "2023-03",
+        "netWorth": 597.32
+      },
+      {
+        "month": "2023-04",
+        "netWorth": 417.41
+      },
+      {
+        "month": "2023-05",
+        "netWorth": 167.7
+      },
+      {
+        "month": "2023-06",
+        "netWorth": 2825.69
+      },
+      {
+        "month": "2023-07",
+        "netWorth": 5126.85
+      },
+      {
+        "month": "2023-08",
+        "netWorth": 7679.41
+      },
+      {
+        "month": "2023-09",
+        "netWorth": 9585.94
+      },
+      {
+        "month": "2023-10",
+        "netWorth": 11515.65
+      },
+      {
+        "month": "2023-11",
+        "netWorth": 14016.4
+      },
+      {
+        "month": "2023-12",
+        "netWorth": 19318.66
+      },
+      {
+        "month": "2024-01",
+        "netWorth": 20715.44
+      },
+      {
+        "month": "2024-02",
+        "netWorth": 21068.5
+      },
+      {
+        "month": "2024-03",
+        "netWorth": 23952.7
+      },
+      {
+        "month": "2024-04",
+        "netWorth": 26000.91
+      },
+      {
+        "month": "2024-05",
+        "netWorth": 28254.3
+      },
+      {
+        "month": "2024-06",
+        "netWorth": 30303.24
+      },
+      {
+        "month": "2024-07",
+        "netWorth": 31695.34
+      },
+      {
+        "month": "2024-08",
+        "netWorth": 34109.73
+      },
+      {
+        "month": "2024-09",
+        "netWorth": 35897.07
+      },
+      {
+        "month": "2024-10",
+        "netWorth": 37651.13
+      },
+      {
+        "month": "2024-11",
+        "netWorth": 39749.21
+      },
+      {
+        "month": "2024-12",
+        "netWorth": 35600.09
+      },
+      {
+        "month": "2025-01",
+        "netWorth": 57908.76
+      },
+      {
+        "month": "2025-02",
+        "netWorth": 59016.99
+      },
+      {
+        "month": "2025-03",
+        "netWorth": 59841.57
+      },
+      {
+        "month": "2025-04",
+        "netWorth": 63008.36
+      },
+      {
+        "month": "2025-05",
+        "netWorth": 83801.89
+      },
+      {
+        "month": "2025-06",
+        "netWorth": 89451.72
+      },
+      {
+        "month": "2025-07",
+        "netWorth": 90890.11
+      },
+      {
+        "month": "2025-08",
+        "netWorth": 93728.4
+      },
+      {
+        "month": "2025-09",
+        "netWorth": 96595.17
+      },
+      {
+        "month": "2025-10",
+        "netWorth": 87959.86
+      },
+      {
+        "month": "2025-11",
+        "netWorth": 87206.55
+      },
+      {
+        "month": "2025-12",
+        "netWorth": 121508.93
+      },
+      {
+        "month": "2026-01",
+        "netWorth": 123107.59
+      },
+      {
+        "month": "2026-02",
+        "netWorth": 89503.88
+      },
+      {
+        "month": "2026-03",
+        "netWorth": 122805.45
+      },
+      {
+        "month": "2026-04",
+        "netWorth": 130417.71
+      },
+      {
+        "month": "2026-05",
+        "netWorth": 104265.57
+      },
+      {
+        "month": "2026-06",
+        "netWorth": 156436.27
+      }
+    ],
+    "balancesByMonth": {
+      "2022-01": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 1323.62
+        }
+      ],
+      "2022-02": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 1323.56
+        }
+      ],
+      "2022-03": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 499.57
+        }
+      ],
+      "2022-04": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 464.61
+        }
+      ],
+      "2022-05": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 3.44
+        }
+      ],
+      "2022-06": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 2.26
+        }
+      ],
+      "2022-09": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 882.05
+        }
+      ],
+      "2022-12": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 1360.06
+        }
+      ],
+      "2023-01": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 1001.46
+        }
+      ],
+      "2023-02": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 956.5
+        }
+      ],
+      "2023-03": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 597.32
+        }
+      ],
+      "2023-04": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 417.41
+        }
+      ],
+      "2023-05": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 167.7
+        }
+      ],
+      "2023-06": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 2825.69
+        }
+      ],
+      "2023-07": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 5126.85
+        }
+      ],
+      "2023-08": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 7679.41
+        }
+      ],
+      "2023-09": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 9585.94
+        }
+      ],
+      "2023-10": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 11515.65
+        }
+      ],
+      "2023-11": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 14016.4
+        }
+      ],
+      "2023-12": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 19318.66
+        }
+      ],
+      "2024-01": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 20715.44
+        }
+      ],
+      "2024-02": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 21068.5
+        }
+      ],
+      "2024-03": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 23952.7
+        }
+      ],
+      "2024-04": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 26000.91
+        }
+      ],
+      "2024-05": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 28254.3
+        }
+      ],
+      "2024-06": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 30303.24
+        }
+      ],
+      "2024-07": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 31695.34
+        }
+      ],
+      "2024-08": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 34109.73
+        }
+      ],
+      "2024-09": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 35897.07
+        }
+      ],
+      "2024-10": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 37651.13
+        }
+      ],
+      "2024-11": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 39749.21
+        }
+      ],
+      "2024-12": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 35600.09
+        }
+      ],
+      "2025-01": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 37405.67
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 20503.09
+        }
+      ],
+      "2025-02": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 39086.23
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 19930.76
+        }
+      ],
+      "2025-03": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 34046.83
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 25794.74
+        }
+      ],
+      "2025-04": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 36256.14
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 13455.1
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 13297.12
+        }
+      ],
+      "2025-05": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 40541.42
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 29805.37
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 13455.1
+        }
+      ],
+      "2025-06": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 42806.2
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 33190.42
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 13455.1
+        }
+      ],
+      "2025-07": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 42388.4
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 35046.61
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 13455.1
+        }
+      ],
+      "2025-08": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 42791.25
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 37482.05
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 13455.1
+        }
+      ],
+      "2025-09": [
+        {
+          "account": "Schwab IRA",
+          "amount": 49359.48
+        },
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 33780.59
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 13455.1
+        }
+      ],
+      "2025-10": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 35810.65
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 34205.36
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 17943.85
+        }
+      ],
+      "2025-11": [
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 37292.99
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 32665.58
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 17247.98
+        }
+      ],
+      "2025-12": [
+        {
+          "account": "Schwab IRA",
+          "amount": 52567.82
+        },
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 36275.53
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 32665.58
+        }
+      ],
+      "2026-01": [
+        {
+          "account": "Schwab IRA",
+          "amount": 61219.16
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 32665.58
+        },
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 29222.85
+        }
+      ],
+      "2026-02": [
+        {
+          "account": "Schwab Brokerage",
+          "amount": 36342.09
+        },
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 29554.85
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 23606.94
+        }
+      ],
+      "2026-03": [
+        {
+          "account": "Schwab IRA",
+          "amount": 55974.59
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 36342.09
+        },
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 30488.77
+        }
+      ],
+      "2026-04": [
+        {
+          "account": "Schwab IRA",
+          "amount": 64546.43
+        },
+        {
+          "account": "Schwab Brokerage",
+          "amount": 36342.09
+        },
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 29529.19
+        }
+      ],
+      "2026-05": [
+        {
+          "account": "Schwab Brokerage",
+          "amount": 46247.75
+        },
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 31545.97
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 26471.85
+        }
+      ],
+      "2026-06": [
+        {
+          "account": "Schwab Brokerage",
+          "amount": 46247.75
+        },
+        {
+          "account": "Schwab Checking Cash",
+          "amount": 31545.97
+        },
+        {
+          "account": "Fidelity 401k",
+          "amount": 26591.39
+        },
+        {
+          "account": "Schwab IRA",
+          "amount": 26471.85
+        },
+        {
+          "account": "RBC Fund",
+          "amount": 22079.31
+        },
+        {
+          "account": "Robinhood Investing",
+          "amount": 3500.0
+        }
+      ]
+    },
+    "latestMonth": "2026-06"
+  },
+  "files": 135,
+  "latestNetWorth": 156436.27,
+  "notes": [
+    "Cash flow uses Schwab Checking plus Amex, Prime Visa, and Robinhood Gold Card activity from Jan 2024 through May 2026.",
+    "Credit card payments are transfers; card purchases explain the underlying spend.",
+    "Net worth uses the latest statement ending balance per account, including Schwab Checking Cash. Unknown-month balance rows are included in the latest snapshot only.",
+    "Robinhood Investing activity has no true ending-balance row in the imported files, so net worth includes a temporary $3,500 manual override."
+  ]
+}

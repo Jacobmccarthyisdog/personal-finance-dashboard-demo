@@ -1,0 +1,11 @@
+{
+  "name": "sankey-personal-finance-vercel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "python3 ../scripts/build_vercel_payload.py --output public/finance-payload.json",
+    "build": "node scripts/build.mjs",
+    "dev": "python3 -m http.server 4173 --directory public"
+  }
+}

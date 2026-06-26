@@ -1,0 +1,5 @@
+interface:
+  display_name: "Brand Skill"
+  short_description: "Personal finance audit dashboard brand"
+  brand_color: "#D85A30"
+  default_prompt: "Use $brand-skill to style this finance dashboard with the personal audit brand."
