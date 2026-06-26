@@ -1,24 +1,27 @@
-# Python
+# Build output
+vercel-finance-dashboard/dist/
+
+# Dependencies
+node_modules/
+
+# Local env / editor
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+
+# Python / local scratch
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-.env
-.env.*
 
-# Streamlit
-.streamlit/secrets.toml
-
-# Personal finance data
-/data/raw/*
-!/data/raw/.gitkeep
-/data/processed/*
-!/data/processed/.gitkeep
-/data/database/*
-!/data/database/.gitkeep
-/site/*.html
-
-# OS/editor
-.DS_Store
-.vscode/
-.idea/
+# Private/raw finance data should never be committed
+data/
+site/
+*.sqlite
+*.db
+*.pdf
+*.csv
+*.xlsx
