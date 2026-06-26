@@ -1,5 +1,6 @@
 (() => {
   const money = (value) => `$${Number(value || 0).toLocaleString(undefined, { maximumFractionDigits: 0 })}`;
+  const pct = (value) => `${(Number(value || 0) * 100).toFixed(1)}%`;
   const monthName = (value) => {
     if (!value) return 'Unknown';
     const [year, month] = value.split('-').map(Number);
@@ -7,18 +8,40 @@
   };
   const round2 = (value) => Math.round(Number(value || 0) * 100) / 100;
 
-  const income = [9650, 9875, 10125, 9825, 10450, 11850, 10075, 10150, 10250, 10125, 10200, 11100];
-  const spend = [4920, 5385, 4710, 9100, 5240, 9900, 4880, 5045, 8800, 5190, 8700, 6425];
-  const investments = [900, 1050, 1250, 950, 1450, 2100, 1100, 1200, 1400, 1250, 1500, 1900];
-  const transfers = [80, 115, 95, 160, 90, 135, 75, 90, 130, 80, 105, 125];
-  const noise = [1.08, 0.92, 1.14, 0.83, 1.22, 0.96, 0.9, 1.04, 0.88, 1.16, 0.94, 1.1];
+  const accountColors = {
+    'Taxable Brokerage': '#2b2925',
+    '401k': '#5e6654',
+    'High Yield Savings': '#9d927f',
+    'Roth IRA': '#c79a54',
+    'Checking Cash': '#b75a3a',
+    'HSA': '#d4cbb8',
+    'Total net worth': '#1f1d1a'
+  };
+  const fallbackColors = ['#2b2925', '#5e6654', '#9d927f', '#c79a54', '#b75a3a', '#d4cbb8'];
+  const accountColor = (account, index) => accountColors[account] || fallbackColors[index % fallbackColors.length];
+
+  const cashInputs = {
+    income: [9650, 9875, 10125, 9825, 10450, 11850, 10075, 10150, 10250, 10125, 10200, 11100],
+    spend: [4920, 5385, 4710, 9100, 5240, 9900, 4880, 5045, 8800, 5190, 8700, 6425],
+    investments: [900, 1050, 1250, 950, 1450, 2100, 1100, 1200, 1400, 1250, 1500, 1900],
+    transfers: [80, 115, 95, 160, 90, 135, 75, 90, 130, 80, 105, 125],
+    noise: [1.08, 0.92, 1.14, 0.83, 1.22, 0.96, 0.9, 1.04, 0.88, 1.16, 0.94, 1.1]
+  };
+
+  const accountSeries = {
+    'Taxable Brokerage': [48000, 51000, 54000, 53500, 58000, 61000, 60000, 65500, 68400, 66700, 71000, 72732],
+    '401k': [48000, 49000, 50500, 51000, 53300, 55700, 54800, 58500, 60300, 60800, 63800, 65076],
+    'High Yield Savings': [39500, 38600, 43000, 39600, 44800, 46200, 44200, 48300, 50300, 47900, 49200, 47212],
+    'Roth IRA': [27000, 28500, 29800, 30400, 32600, 33800, 33500, 35600, 37000, 37400, 38600, 39045.6],
+    'Checking Cash': [11500, 9800, 14200, 8800, 13500, 5900, 12300, 13600, 13200, 10000, 15000, 21692],
+    'HSA': [4400, 5000, 5300, 4300, 3500, 8600, 5000, 3800, 2700, 5800, 5100, 9442.4]
+  };
 
   let cachedPayload = null;
 
-  function recomputeDemoPayload(payload) {
-    if (!payload || !Array.isArray(payload.months)) return payload;
+  function rewriteCashflow(payload) {
     const latestView = payload.views?.[payload.months.at(-1)] || payload.views?.All || {};
-    const defaultCategories = [
+    const defaults = [
       { bucket: 'Rent', amount: 2915 },
       { bucket: 'Groceries', amount: 616 },
       { bucket: 'Restaurants Bars', amount: 462 },
@@ -28,7 +51,7 @@
       { bucket: 'Transportation', amount: 286 },
       { bucket: 'Subscriptions', amount: 121 }
     ];
-    const categories = (latestView.spendBreakdown?.length ? latestView.spendBreakdown : defaultCategories)
+    const categories = (latestView.spendBreakdown?.length ? latestView.spendBreakdown : defaults)
       .map((row) => ({ bucket: row.bucket, amount: Number(row.amount || 0) }));
     const categoryBase = categories.reduce((sum, row) => sum + row.amount, 0) || 1;
     const views = {};
@@ -36,17 +59,17 @@
     const categoryMonth = [];
 
     payload.months.forEach((month, index) => {
-      const inflows = income[index] ?? income.at(-1);
-      const totalSpend = spend[index] ?? spend.at(-1);
-      const investmentAmount = investments[index] ?? investments.at(-1);
-      const transferAmount = transfers[index] ?? transfers.at(-1);
+      const inflows = cashInputs.income[index] ?? cashInputs.income.at(-1);
+      const totalSpend = cashInputs.spend[index] ?? cashInputs.spend.at(-1);
+      const investmentAmount = cashInputs.investments[index] ?? cashInputs.investments.at(-1);
+      const transferAmount = cashInputs.transfers[index] ?? cashInputs.transfers.at(-1);
       const outflows = round2(totalSpend + investmentAmount + transferAmount);
       const retained = round2(inflows - outflows);
       const savingsRate = round2(retained / inflows);
-      const monthNoise = noise[index] ?? 1;
-      const spendBreakdown = categories.map((row, catIndex) => ({
+      const noise = cashInputs.noise[index] ?? 1;
+      const spendBreakdown = categories.map((row, categoryIndex) => ({
         bucket: row.bucket,
-        amount: round2(totalSpend * (row.amount / categoryBase) * (catIndex % 2 ? 2 - monthNoise : monthNoise))
+        amount: round2(totalSpend * (row.amount / categoryBase) * (categoryIndex % 2 ? 2 - noise : noise))
       }));
       const scale = totalSpend / (spendBreakdown.reduce((sum, row) => sum + row.amount, 0) || 1);
       spendBreakdown.forEach((row) => { row.amount = round2(row.amount * scale); });
@@ -67,13 +90,12 @@
         },
         allocationLinks: [
           { source: 'Payroll', target: 'Available Cash', value: inflows },
+          retained < 0 ? { source: 'Prior Cash Buffer', target: 'Available Cash', value: Math.abs(retained) } : null,
           { source: 'Available Cash', target: 'Total Spend', value: totalSpend },
           { source: 'Available Cash', target: 'Investments', value: investmentAmount },
           { source: 'Available Cash', target: 'Transfers', value: transferAmount },
-          retained >= 0
-            ? { source: 'Available Cash', target: 'Retained Cash', value: retained }
-            : { source: 'Prior Cash Buffer', target: 'Available Cash', value: Math.abs(retained) }
-        ],
+          retained >= 0 ? { source: 'Available Cash', target: 'Retained Cash', value: retained } : null
+        ].filter(Boolean),
         spendLinks: spendBreakdown.map((row) => ({ source: 'Total Spend', target: row.bucket, value: row.amount })),
         spendBreakdown
       };
@@ -94,13 +116,12 @@
       summary: totals,
       allocationLinks: [
         { source: 'Payroll', target: 'Available Cash', value: totals.inflows },
+        totals.retained < 0 ? { source: 'Prior Cash Buffer', target: 'Available Cash', value: Math.abs(totals.retained) } : null,
         { source: 'Available Cash', target: 'Total Spend', value: totals.totalSpend },
         { source: 'Available Cash', target: 'Investments', value: totals.investments },
         { source: 'Available Cash', target: 'Transfers', value: totals.transfers },
-        totals.retained >= 0
-          ? { source: 'Available Cash', target: 'Retained Cash', value: totals.retained }
-          : { source: 'Prior Cash Buffer', target: 'Available Cash', value: Math.abs(totals.retained) }
-      ],
+        totals.retained >= 0 ? { source: 'Available Cash', target: 'Retained Cash', value: totals.retained } : null
+      ].filter(Boolean),
       spendLinks: totalBreakdown.map((row) => ({ source: 'Total Spend', target: row.bucket, value: row.amount })),
       spendBreakdown: totalBreakdown
     };
@@ -108,6 +129,29 @@
     payload.views = views;
     payload.monthly = monthly;
     payload.categoryMonth = categoryMonth;
+  }
+
+  function rewriteNetWorth(payload) {
+    const accounts = Object.keys(accountSeries);
+    const balancesByMonth = {};
+    const series = payload.months.map((month, index) => {
+      const rows = accounts.map((account) => ({ account, amount: Number(accountSeries[account][index] || accountSeries[account].at(-1)) }));
+      const total = round2(rows.reduce((sum, row) => sum + row.amount, 0));
+      balancesByMonth[month] = rows;
+      return { month, netWorth: total };
+    });
+    payload.netWorth = {
+      series,
+      balancesByMonth,
+      latestMonth: payload.months.at(-1)
+    };
+    payload.latestNetWorth = series.at(-1).netWorth;
+  }
+
+  function preparePayload(payload) {
+    if (!payload?.months?.length) return payload;
+    rewriteCashflow(payload);
+    rewriteNetWorth(payload);
     payload.notes = [];
     cachedPayload = payload;
     return payload;
@@ -119,7 +163,7 @@
     const url = String(args[0]?.url || args[0] || '');
     if (url.includes('finance-payload.json')) {
       const originalJson = response.json.bind(response);
-      response.json = async () => recomputeDemoPayload(await originalJson());
+      response.json = async () => preparePayload(await originalJson());
     }
     return response;
   };
@@ -129,17 +173,19 @@
     const style = document.createElement('style');
     style.id = 'demoEnhancementStyles';
     style.textContent = `
+      .net-worth-layout { display: block !important; }
+      .net-worth-layout > .panel:not(.net-worth-trend-panel) { display: none !important; }
       .net-worth-trend-panel { min-height: 760px; }
       .net-worth-chart-wrap { min-height: 570px; }
-      .net-worth-chart-wrap svg { min-width: 1040px; }
+      .net-worth-chart-wrap svg, #netWorthTrend { min-width: 1040px; }
       .chart-legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 16px; align-items: center; }
       .chart-legend-item { display: inline-flex; align-items: center; gap: 8px; color: var(--ink-soft); font-size: 0.9rem; font-weight: 800; }
       .chart-legend-swatch { width: 14px; height: 14px; border-radius: 4px; display: inline-block; box-shadow: inset 0 0 0 1px rgba(43,41,37,0.12); }
-      .networth-axis { stroke: rgba(43,41,37,0.13); }
+      .networth-axis { stroke: rgba(43,41,37,0.12); }
       .networth-bar-segment { transition: opacity 140ms ease; }
       .networth-bar-segment:hover { opacity: 0.84; }
-      .networth-total-line { fill: none; stroke: #2b2925; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
-      .networth-total-dot { fill: #2b2925; stroke: #fffdf8; stroke-width: 2; }
+      .networth-total-line { fill: none; stroke: #1f1d1a; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+      .networth-total-dot { fill: #1f1d1a; stroke: #fffdf8; stroke-width: 2; }
       .networth-label { fill: var(--ink-soft); font-size: 12px; font-weight: 800; }
       .networth-top-label { fill: var(--ink-soft); font-size: 13px; font-weight: 900; }
       .review-grid-single { grid-template-columns: 1fr !important; }
@@ -149,47 +195,40 @@
 
   function renderNetWorthStackedChart(payload) {
     const svg = document.querySelector('#netWorthTrend');
-    if (!svg || !payload?.netWorth?.balancesByMonth || svg.querySelector('[data-networth-stacked]')) return;
+    if (!svg || !payload?.netWorth?.balancesByMonth) return;
+    if (svg.querySelector('[data-networth-stacked]')) return;
     svg.setAttribute('viewBox', '0 0 1240 620');
     svg.setAttribute('aria-label', 'Net worth stacked monthly bar chart');
+    svg.closest('.trend-wrap')?.classList.add('net-worth-chart-wrap');
+
     const months = payload.netWorth.series.map((row) => row.month);
-    const latestMonth = payload.netWorth.latestMonth;
-    const latestRows = payload.netWorth.balancesByMonth[latestMonth] || [];
-    const accounts = latestRows.map((row) => row.account);
-    const colorMap = {
-      'Taxable Brokerage': '#2f3328',
-      '401k': '#596678',
-      'High Yield Savings': '#5dcaa5',
-      'Roth IRA': '#d8a255',
-      'Checking Cash': '#d85a30',
-      'HSA': '#8a8177'
-    };
-    const fallback = ['#2f3328', '#596678', '#5dcaa5', '#d8a255', '#d85a30', '#8a8177', '#b68b69'];
-    const accountColor = (account, index) => colorMap[account] || fallback[index % fallback.length];
+    const accounts = Object.keys(accountSeries);
     const rows = months.map((month) => {
       const balances = payload.netWorth.balancesByMonth[month] || [];
       const balanceMap = Object.fromEntries(balances.map((row) => [row.account, Number(row.amount || 0)]));
-      const total = balances.reduce((sum, row) => sum + Number(row.amount || 0), 0);
+      const total = round2(balances.reduce((sum, row) => sum + Number(row.amount || 0), 0));
       return { month, total, values: accounts.map((account) => ({ account, value: balanceMap[account] || 0 })) };
     });
+
     const width = 1240;
     const height = 620;
     const pad = { top: 42, right: 34, bottom: 76, left: 82 };
     const chartWidth = width - pad.left - pad.right;
     const chartHeight = height - pad.top - pad.bottom;
-    const maxTotal = Math.max(...rows.map((row) => row.total), 1);
-    const maxY = Math.ceil((maxTotal * 1.12) / 50000) * 50000;
+    const maxY = Math.ceil((Math.max(...rows.map((row) => row.total), 1) * 1.12) / 50000) * 50000;
     const y = (value) => pad.top + chartHeight - (value / maxY) * chartHeight;
     const groupWidth = chartWidth / rows.length;
     const barWidth = Math.min(62, groupWidth * 0.62);
     const x = (index) => pad.left + groupWidth * index + (groupWidth - barWidth) / 2;
     const xCenter = (index) => x(index) + barWidth / 2;
+
     let markup = '<g data-networth-stacked="true">';
     for (let i = 0; i <= 5; i++) {
       const tickValue = (maxY / 5) * i;
       const tickY = y(tickValue);
       markup += `<line class="networth-axis" x1="${pad.left}" y1="${tickY}" x2="${width - pad.right}" y2="${tickY}"></line><text class="networth-label" x="${pad.left - 12}" y="${tickY + 4}" text-anchor="end">${money(tickValue)}</text>`;
     }
+
     rows.forEach((row, index) => {
       let running = 0;
       row.values.forEach((segment, segmentIndex) => {
@@ -203,6 +242,7 @@
         markup += `<text class="networth-label" x="${xCenter(index)}" y="${height - 22}" text-anchor="middle">${row.month.slice(2)}</text>`;
       }
     });
+
     const linePoints = rows.map((row, index) => `${xCenter(index)},${y(row.total)}`).join(' ');
     markup += `<polyline class="networth-total-line" points="${linePoints}"></polyline>`;
     rows.forEach((row, index) => {
@@ -211,6 +251,7 @@
     const last = rows.at(-1);
     markup += `<line x1="${xCenter(rows.length - 1)}" y1="${y(last.total)}" x2="${xCenter(rows.length - 1)}" y2="${height - pad.bottom}" stroke="rgba(43,41,37,0.18)" stroke-dasharray="6 8"></line><text class="networth-top-label" x="${width - pad.right}" y="${y(last.total) - 14}" text-anchor="end">${money(last.total)} through ${monthName(last.month)}</text></g>`;
     svg.innerHTML = markup;
+
     let legend = document.querySelector('#netWorthLegend');
     if (!legend) {
       legend = document.createElement('div');
@@ -218,10 +259,12 @@
       legend.className = 'chart-legend';
       svg.closest('.trend-wrap')?.after(legend);
     }
-    legend.innerHTML = [
-      ...accounts.map((account, index) => ({ label: account, color: accountColor(account, index) })),
-      { label: 'Total net worth', color: '#2b2925' }
-    ].map((item) => `<div class="chart-legend-item"><span class="chart-legend-swatch" style="background:${item.color}"></span><span>${item.label}</span></div>`).join('');
+    legend.innerHTML = [...accounts, 'Total net worth'].map((account, index) => `
+      <div class="chart-legend-item">
+        <span class="chart-legend-swatch" style="background:${accountColor(account, index)}"></span>
+        <span>${account}</span>
+      </div>
+    `).join('');
   }
 
   function addMonthlyLegend() {
@@ -239,12 +282,15 @@
     svg.closest('.trend-wrap')?.after(legend);
   }
 
-  function hideDemoNotes() {
+  function hideDemoNotesAndBalanceMix() {
     const notes = document.querySelector('#noteList');
-    const panel = notes?.closest('.panel');
-    if (panel) panel.style.display = 'none';
-    const grid = notes?.closest('.dashboard-grid');
-    if (grid) grid.classList.add('review-grid-single');
+    const notesPanel = notes?.closest('.panel');
+    if (notesPanel) notesPanel.style.display = 'none';
+    const reviewGrid = notes?.closest('.dashboard-grid');
+    if (reviewGrid) reviewGrid.classList.add('review-grid-single');
+    document.querySelectorAll('.net-worth-layout > .panel:not(.net-worth-trend-panel)').forEach((panel) => {
+      panel.style.display = 'none';
+    });
   }
 
   let queued = false;
@@ -256,7 +302,7 @@
       injectStyles();
       if (cachedPayload) renderNetWorthStackedChart(cachedPayload);
       addMonthlyLegend();
-      hideDemoNotes();
+      hideDemoNotesAndBalanceMix();
     });
   }
 
